@@ -1,0 +1,20 @@
+/*utilidades globales*/
+*{margin: 0%;
+padding: 0%;
+}
+a{
+    text-decoration: none; /*decoracion de link*/
+}
+header{
+    background: #E1A4A4; /*color de fondo*/
+    display flex: ;
+    align-items: center;/*alinear verticalmente */
+    height: 40px;/*altura de color*/
+}
+
+nav{display: flex; /*para ponerlos en manera horizontal y no vertical*/
+
+}
+li{
+    list-style-type: none: /*para darle estilo a la lista*/
+}
